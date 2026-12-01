@@ -29,6 +29,8 @@ The service is designed not to persist submitted answer text as part of its disc
 
 Depending on the API key configuration, derived assessment results may be cached to support reuse of previous evaluations.
 
+These are kept only as long as needed to provide the service.
+
 ### Learning and caching controls
 
 Anonymous MCP access operates with learning disabled.
