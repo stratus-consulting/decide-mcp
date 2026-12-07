@@ -80,7 +80,7 @@ The service is accessible through MCP for AI agents and through a REST API for p
 
 Tool: `validate_migration_discovery`. Listed in the official MCP registry as `io.github.stratus-consulting/stratus-decide`.
 
-Without a key, each call returns up to 10 of the highest-severity risks (the summary still counts all of them), each network address gets a daily grading budget, and learning is off.
+Without a key, each call returns up to 25 of the highest-severity risks (the summary still counts all of them), each network address gets a daily grading budget, and learning is off.
 
 **REST (API key issued by Stratus)**
 

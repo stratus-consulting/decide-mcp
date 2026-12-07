@@ -44,7 +44,7 @@ Rules that affect your result:
 | `coverage_project`, `coverage_objects` | Per topic: `covered`, `partial`, `missing` or `not_applicable` |
 | `risks_omitted` | How many risks were left out of the list |
 
-How many risks are listed: up to 25 by default with an API key (`max_risks` changes it, up to 500). Anonymous MCP calls are capped at 10. The `summary` always counts every risk.
+How many risks are listed: up to 25 by default with an API key (`max_risks` changes it, up to 500). Anonymous MCP calls are capped at 25. The `summary` always counts every risk.
 
 `not_resubmitted` means the question or flag was left out, not that the risk was resolved.
 
